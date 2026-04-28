@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Overwatch</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            max-width: 720px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            color: #222;
+            line-height: 1.55;
+        }
+        h1 { font-size: 1.8rem; margin-bottom: 0.25rem; }
+        h2 { font-size: 1.15rem; margin-top: 2rem; }
+        .effective { color: #666; font-size: 0.9rem; margin-bottom: 2rem; }
+        ul { padding-left: 1.25rem; }
+        li { margin-bottom: 0.4rem; }
+        code { background: #f3f3f3; padding: 1px 4px; border-radius: 3px; font-size: 0.9em; }
+        a { color: #0366d6; }
+    </style>
+</head>
+<body>
+
+<h1>Privacy Policy — Overwatch</h1>
+<p class="effective">Effective date: April 28, 2026</p>
+
+<p>
+    Overwatch is a personal Android application for viewing security cameras and controlling smart-home relays
+    on a private local network. This policy describes what data the app handles, why, and where it goes.
+</p>
+
+<h2>1. Information the app accesses</h2>
+
+<h3>Microphone audio</h3>
+<p>
+    The app uses the device microphone <strong>only</strong> while you actively hold the talk button to speak
+    through a camera's two-way audio channel. Captured audio is streamed in real time, over your local network,
+    to the Dahua camera you select. It is <strong>not recorded, not stored on your device, and not transmitted
+    to any third party or cloud service</strong>. Pre-recorded audio presets (e.g. greetings) are bundled with
+    the app and never capture microphone input.
+</p>
+
+<h3>Location and Wi-Fi state</h3>
+<p>
+    Android requires location permission in order to read details about the currently connected Wi-Fi network
+    (SSID, signal strength). The app uses this <strong>only</strong> to display the connection status of the
+    device on which it runs. No location coordinates are collected, logged, or transmitted.
+</p>
+
+<h3>Local network connections</h3>
+<p>
+    The app connects to security cameras and a smart-home relay server on your <em>own</em> local network,
+    using addresses you have configured. No camera streams, audio, or relay-control commands leave your local
+    network.
+</p>
+
+<h3>Local preferences</h3>
+<p>
+    Your in-app preferences (camera ordering, per-camera mute state) are stored locally on the device using
+    Android Jetpack DataStore. They are never uploaded.
+</p>
+
+<h2>2. Third-party services</h2>
+
+<p>The app integrates the following Google services:</p>
+
+<ul>
+    <li>
+        <strong>Firebase Crashlytics</strong> — collects technical diagnostic information when the app crashes
+        (stack trace, device model, OS version, app version) so problems can be identified and fixed. No
+        personally identifiable information is intentionally included in crash reports.
+    </li>
+    <li>
+        <strong>Firebase Analytics</strong> — collects aggregate usage information (app opens, screen views,
+        device type, country/region, app version, an Android-generated app instance ID, and on supported
+        devices the Advertising ID). This is used solely to understand how the app is used and to detect
+        regressions.
+    </li>
+</ul>
+
+<p>
+    Data sent to these services is processed by Google in accordance with the
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the
+    <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a> documentation.
+</p>
+
+<h2>3. What the app does <em>not</em> do</h2>
+
+<ul>
+    <li>It does <strong>not</strong> require an account, sign-in, or any personal information from you.</li>
+    <li>It does <strong>not</strong> show advertisements.</li>
+    <li>It does <strong>not</strong> sell or share any data with advertisers, brokers, or other third parties.</li>
+    <li>It does <strong>not</strong> upload your camera video, images, or microphone audio to any cloud service.</li>
+    <li>It is <strong>not</strong> directed at children under 13, and no data is knowingly collected from them.</li>
+</ul>
+
+<h2>4. Data retention</h2>
+<p>
+    Crash reports and analytics events are retained by Google according to Firebase's standard retention
+    settings. Locally stored preferences remain on your device until you uninstall the app or clear its data.
+    Microphone audio is held only in memory for the duration of an active talk session and is discarded when
+    the session ends.
+</p>
+
+<h2>5. Your choices</h2>
+<ul>
+    <li>You can deny or revoke the microphone permission at any time from Android Settings; the talk feature
+        will be disabled but the rest of the app continues to work.</li>
+    <li>You can opt out of Firebase Analytics personalization by resetting or limiting the Advertising ID in
+        your device settings.</li>
+    <li>Uninstalling the app removes all locally stored preferences from the device.</li>
+</ul>
+
+<h2>6. Changes to this policy</h2>
+<p>
+    If this policy changes, the updated version will be published at this same URL with a revised effective
+    date.
+</p>
+
+<h2>7. Contact</h2>
+<p>
+    Questions about this policy or requests related to your data can be sent to
+    <a href="mailto:danilo.cej@gmail.com">danilo.cej@gmail.com</a>.
+</p>
+
+</body>
+</html>
